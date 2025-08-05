@@ -12,6 +12,19 @@ Tested with 23.10.0 / 23.10.1, earlier versions may work.
 
 Please report issues or future requests on the linked github.
 
+## How to use
+
+1. Install the plugin
+2. restart Anki
+3. Go to the browser of your deck
+4. Select "cards" view
+5. Select the card you want to copy **from**
+6. Click Cards > Transfer Review History > select current selection for transfer
+7. Select the card you want to copy **to**
+8. Click Cards > Transfer Review History > copy review history into current selection (replace)
+
+You can find more configurations in the main menu under Tools > Transfer Review History
+
 ## Changelog
 
 ### 2024-01-03
